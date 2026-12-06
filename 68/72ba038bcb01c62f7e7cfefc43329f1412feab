@@ -1,0 +1,27 @@
+core/src/main/java/tc/oc/pgm/score/ScoreDefinition.java
+  s_695d3420844d45::t_330c86e59a707c 55-56
+  s_695d3420844d45::t_572936ce223719 58
+  s_695d3420844d45::t_017146263cb2d4 57
+  s_695d3420844d45::t_698bf7edfeb98d 59-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6872ba038bcb01c62f7e7cfefc43329f1412feab",
+  "prompts": {},
+  "humans": {
+    "h_a954843f2693a3": {
+      "author": "TTtie <me@tttie.cz>"
+    }
+  },
+  "sessions": {
+    "s_695d3420844d45": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1796571612671",
+        "model": "unknown"
+      },
+      "human_author": "TTtie <me@tttie.cz>"
+    }
+  }
+}
