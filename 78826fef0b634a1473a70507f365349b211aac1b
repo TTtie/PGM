@@ -1,0 +1,16 @@
+util/src/main/i18n/templates/map.properties
+  h_a954843f2693a3 184-186
+core/src/main/java/tc/oc/pgm/command/VotingCommand.java
+  h_a954843f2693a3 55-57,60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "78826fef0b634a1473a70507f365349b211aac1b",
+  "prompts": {},
+  "humans": {
+    "h_a954843f2693a3": {
+      "author": "TTtie <me@tttie.cz>"
+    }
+  }
+}
