@@ -1,0 +1,17 @@
+platform/platform-modern/src/main/java/tc/oc/pgm/platform/modern/util/PGMServerLevel.java
+  h_a954843f2693a3 29,48,66,122
+  h_a954843f2693a3 121
+platform/platform-modern/src/main/java/tc/oc/pgm/platform/modern/impl/ModernNMSHacks.java
+  h_a954843f2693a3 411
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9ec600817918da3a6c444c00f8e0d138ccb51746",
+  "prompts": {},
+  "humans": {
+    "h_a954843f2693a3": {
+      "author": "TTtie <me@tttie.cz>"
+    }
+  }
+}
