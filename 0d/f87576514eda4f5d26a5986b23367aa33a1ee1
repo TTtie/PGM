@@ -1,0 +1,35 @@
+util/src/main/java/tc/oc/pgm/util/nms/NMSHacks.java
+  h_a954843f2693a3 60-61
+platform/platform-modern/src/main/java/tc/oc/pgm/platform/modern/impl/ModernNMSHacks.java
+  h_a954843f2693a3 319-320,408-412
+platform/platform-sportpaper/src/main/java/tc/oc/pgm/platform/sportpaper/impl/SpNMSHacks.java
+  h_a954843f2693a3 232-236
+platform/platform-modern/src/main/java/tc/oc/pgm/platform/modern/util/PGMServerLevel.java
+  s_695d3420844d45::t_4965c5536e032b 28
+  s_695d3420844d45::t_964066969c4d56 29-30
+  h_a954843f2693a3 47-48,67,121-124
+core/src/main/java/tc/oc/pgm/listeners/WorldProblemListener.java
+  h_a954843f2693a3 69-70
+  h_a954843f2693a3 71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0df87576514eda4f5d26a5986b23367aa33a1ee1",
+  "prompts": {},
+  "humans": {
+    "h_a954843f2693a3": {
+      "author": "TTtie <me@tttie.cz>"
+    }
+  },
+  "sessions": {
+    "s_695d3420844d45": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1796571612671",
+        "model": "unknown"
+      },
+      "human_author": null
+    }
+  }
+}
