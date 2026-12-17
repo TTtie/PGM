@@ -1,0 +1,56 @@
+core/src/main/java/tc/oc/pgm/api/region/Region.java
+  s_a192c129ba53df::t_53cfebb28e89a3 196
+  s_a192c129ba53df::t_2de4c12e149d3f 26
+  s_a192c129ba53df::t_dbd335a86f77cd 207-209
+  s_a192c129ba53df::t_5a147086d2913c 66-75
+  s_a192c129ba53df::t_516d26fb96f3f3 76-77
+core/src/main/java/tc/oc/pgm/snapshot/WorldSnapshot.java
+  s_a192c129ba53df::t_5cfdf7041aca47 48-49,51
+  s_a192c129ba53df::t_7b238ec80e5b3b 34-36
+util/src/main/java/tc/oc/pgm/util/nms/NMSHacks.java
+  s_a192c129ba53df::t_80ffe1d8498202 57-58
+core/src/main/java/tc/oc/pgm/tracker/trackers/CombatLogTracker.java
+  s_a192c129ba53df::t_4df832be8943ad 36
+  s_a192c129ba53df::t_193d11d4e8cbdf 219-225,230
+platform/platform-modern/src/main/java/tc/oc/pgm/platform/modern/impl/ModernNMSHacks.java
+  s_a192c129ba53df::t_07b5b3685fde86 406
+  s_a192c129ba53df::t_661495e57b2369 405,407-408
+  s_a192c129ba53df::t_086000021dd9b2 404
+platform/platform-sportpaper/src/main/java/tc/oc/pgm/platform/sportpaper/impl/SpNMSHacks.java
+  s_a192c129ba53df::t_621af978b79b72 224-227
+  s_a192c129ba53df::t_2714a0a76d3a99 223
+core/src/main/java/tc/oc/pgm/points/RegionPointProvider.java
+  s_a192c129ba53df::t_90d760942f8247 16
+  s_a192c129ba53df::t_a1cee3a9ee61ba 78-80,85
+core/src/main/java/tc/oc/pgm/regions/FiniteBlockRegion.java
+  s_a192c129ba53df::t_3d6b37d401e658 99-102
+  s_a192c129ba53df::t_ca0566781d1fbb 98
+core/src/main/java/tc/oc/pgm/regions/XMLRegionReference.java
+  s_a192c129ba53df::t_56a9aa9ae0fa1b 142-145
+  s_a192c129ba53df::t_0077f20eefd679 141
+core/src/main/java/tc/oc/pgm/core/Core.java
+  s_a192c129ba53df::t_06c791eb2c3c82 84
+core/src/main/java/tc/oc/pgm/regions/Union.java
+  s_a192c129ba53df::t_fedb898341e7c0 74,77
+  s_a192c129ba53df::t_3c7728cada8291 67-73,75,78
+  s_a192c129ba53df::t_443d90d5d71ff3 76
+  s_a192c129ba53df::t_d8c2981e8bf4c3 6
+core/src/main/java/tc/oc/pgm/regions/Bounds.java
+  s_a192c129ba53df::t_e8086b7f98fe21 186-197,200,204,207,211,214,219-224,234-238,242-246,251-256,265-269,273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "84430e746f53dcfb3e4087dfa59b9bb0660b42e3",
+  "prompts": {},
+  "sessions": {
+    "s_a192c129ba53df": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d8fcc17abffeW5gf2AWY8XKiZE",
+        "model": "unsloth/Qwen3.6-35B-A3B-GGUF:UD-Q2_K_XL"
+      },
+      "human_author": "TTtie <me@tttie.cz>"
+    }
+  }
+}
